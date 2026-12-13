@@ -1,0 +1,47 @@
+name: Publish verified Matrix Miner OTA payload
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'release-staging/MatrixMiner-v9.10.6-release-payload.zip'
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract and validate release
+        shell: bash
+        run: |
+          mkdir -p release-tmp
+          unzip -q release-staging/MatrixMiner-v9.10.6-release-payload.zip -d release-tmp
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib, json
+          root=Path('release-tmp')
+          meta=json.loads((root/'latest.json').read_text())
+          assert meta['hardware']=='ESP32-2432S028'
+          assert meta['version']=='9.10.6'
+          assert meta['firmware_url']=='https://ixmagicx1.github.io/matrixminer-updates/MatrixMiner-v9.10.6-firmware.bin'
+          b=(root/'MatrixMiner-v9.10.6-firmware.bin').read_bytes()
+          assert len(b)==1614064==meta['size_bytes']
+          assert len(b)<=0x1e0000
+          assert hashlib.sha256(b).hexdigest()==meta['sha256']=='07b8747673dac02df017ddad4c8ce4ae8abcb60bcb234909e0386d8208a28a54'
+          assert b.count(b'9.10.6')>=1
+          print('Firmware release verified',meta['version'],len(b),meta['sha256'])
+          PY
+      - name: Commit public OTA firmware and manifest
+        shell: bash
+        run: |
+          cp release-tmp/MatrixMiner-v9.10.6-firmware.bin ./MatrixMiner-v9.10.6-firmware.bin
+          cp release-tmp/latest.json ./latest.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add MatrixMiner-v9.10.6-firmware.bin latest.json
+          git commit -m "Publish verified Matrix Miner v9.10.6 OTA firmware"
+          git push origin HEAD:main
