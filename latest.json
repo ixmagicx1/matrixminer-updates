@@ -1,7 +1,7 @@
 {
     "hardware": "ESP32-2432S028",
     "version": "9.11.8",
-    "firmware_url": "https://ixmagicx1.github.io/matrixminer-updates/MatrixMiner-v9.11.8-firmware.bin",
+    "firmware_url": "https://ixmagicx1.github.io/matrixminer-updates/MatrixMiner-v9.11.8-firmware.bin?retry=2",
     "size_bytes": 1851424,
     "sha256": "7d1c7af9c9f52a91f62d4f96ce2daf30485da2ad70acb98212508e385bf36b65"
 }
