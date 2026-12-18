@@ -1,9 +1,9 @@
 {
     "hardware": "ESP32-2432S028",
-    "version": "9.11.33",
-    "release_label": "GENESIS-9",
-    "firmware_url": "https://raw.githubusercontent.com/ixmagicx1/matrixminer-updates/5b27a5f942dfcdc2eddfb6a3a0a0aa9650640858/MatrixMiner-GENESIS-9-9.11.33-firmware.bin",
-    "fallback_url": "https://ixmagicx1.github.io/matrixminer-updates/MatrixMiner-GENESIS-9-9.11.33-firmware.bin",
-    "size_bytes": 1923008,
-    "sha256": "6fc0a98e8496f4766c1ecdbf46b6fb62283dd717cdd38057ef4f84f72a74ae70"
+    "version": "9.11.34",
+    "release_label": "GENESIS-10",
+    "firmware_url": "https://raw.githubusercontent.com/ixmagicx1/matrixminer-updates/adbee8ffdbcc54f72419eb38b2913566e458d39d/MatrixMiner-GENESIS-10-9.11.34-firmware.bin",
+    "fallback_url": "https://ixmagicx1.github.io/matrixminer-updates/MatrixMiner-GENESIS-10-9.11.34-firmware.bin",
+    "size_bytes": 1924000,
+    "sha256": "9536d6234735ad4531b0306602c6b25f7850e9b6cc3ceb91692da2a0859472a5"
 }
