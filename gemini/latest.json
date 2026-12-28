@@ -1,11 +1,11 @@
 {
   "family": "GEMINI",
-  "release_label": "GEMINI-2",
+  "release_label": "GEMINI-3",
   "hardware": "ESP32-2432S028",
-  "version": "1.0.1",
-  "firmware_url": "https://raw.githubusercontent.com/ixmagicx1/matrixminer-updates/0d29fa994d1469888023070097be7240c6ab2f52/gemini/GEMINI-2-1.0.1-firmware.bin",
-  "fallback_url": "https://ixmagicx1.github.io/matrixminer-updates/gemini/GEMINI-2-1.0.1-firmware.bin",
-  "size_bytes": 1958176,
-  "sha256": "1eb4a40706d8268ff7e79fcdfec8fe863651b67b9d6c3f0ec53afcfd522cb94b",
-  "message": "GEMINI test-unit OTA qualification; same dual-currency functionality as GEMINI-1."
+  "version": "1.0.2",
+  "firmware_url": "https://raw.githubusercontent.com/ixmagicx1/matrixminer-updates/679568ede89ae1c47d2bf722494e4f908fe44b5b/gemini/GEMINI-3-1.0.2-firmware.bin",
+  "fallback_url": "https://ixmagicx1.github.io/matrixminer-updates/gemini/GEMINI-3-1.0.2-firmware.bin",
+  "size_bytes": 1964800,
+  "sha256": "353709f321168eabad9f9188327288d5556159606a0e0b720de759c5da03b0be",
+  "message": "DUCO read-only wallet monitor and separate BTC/BCH share diagnostics. DUCO mining not enabled."
 }
