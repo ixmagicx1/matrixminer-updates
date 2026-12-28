@@ -1,11 +1,11 @@
 {
   "family": "GEMINI",
-  "release_label": "GEMINI-4",
+  "release_label": "GEMINI-5",
   "hardware": "ESP32-2432S028",
-  "version": "1.0.3",
-  "firmware_url": "https://raw.githubusercontent.com/ixmagicx1/matrixminer-updates/b7cd6a5d21b1a7e9463cd15fc939774408990099/gemini/GEMINI-4-1.0.3-firmware.bin",
-  "fallback_url": "https://ixmagicx1.github.io/matrixminer-updates/gemini/GEMINI-4-1.0.3-firmware.bin",
-  "size_bytes": 1955840,
-  "sha256": "d65983dcabada2e184fd89f616bf302ffc84b3678849b7613b5e509eac515a30",
-  "message": "Personal-unit experimental DUCO-S1 mining qualification; BTC/BCH preserved; not DUCO-team verified."
+  "version": "1.0.4",
+  "firmware_url": "https://raw.githubusercontent.com/ixmagicx1/matrixminer-updates/387ba4cfa27763e1fd7b9adc2530443d8adc1da2/gemini/GEMINI-5-1.0.4-firmware.bin",
+  "fallback_url": "https://ixmagicx1.github.io/matrixminer-updates/gemini/GEMINI-5-1.0.4-firmware.bin",
+  "size_bytes": 1963840,
+  "sha256": "aafc1f1ef14b82386e0d9d2b7fc72f8b710e992c768c8ebf8763edeb66f50e6c",
+  "message": "GEMINI-only DUCO optimized worker, complete message framing and rejection diagnostics. BTC/BCH engine preserved; experimental, not DUCO-team verified."
 }
