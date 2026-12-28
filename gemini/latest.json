@@ -1,11 +1,11 @@
 {
   "family": "GEMINI",
-  "release_label": "GEMINI-5",
+  "release_label": "GEMINI-6",
   "hardware": "ESP32-2432S028",
-  "version": "1.0.4",
-  "firmware_url": "https://raw.githubusercontent.com/ixmagicx1/matrixminer-updates/387ba4cfa27763e1fd7b9adc2530443d8adc1da2/gemini/GEMINI-5-1.0.4-firmware.bin",
-  "fallback_url": "https://ixmagicx1.github.io/matrixminer-updates/gemini/GEMINI-5-1.0.4-firmware.bin",
-  "size_bytes": 1963840,
-  "sha256": "aafc1f1ef14b82386e0d9d2b7fc72f8b710e992c768c8ebf8763edeb66f50e6c",
-  "message": "GEMINI-only DUCO optimized worker, complete message framing and rejection diagnostics. BTC/BCH engine preserved; experimental, not DUCO-team verified."
+  "version": "1.0.5",
+  "firmware_url": "https://raw.githubusercontent.com/ixmagicx1/matrixminer-updates/85a8640c2dea5d5bf4202f0d28f7eeb9c5989bc5/gemini/GEMINI-6-1.0.5-firmware.bin",
+  "fallback_url": "https://ixmagicx1.github.io/matrixminer-updates/gemini/GEMINI-6-1.0.5-firmware.bin",
+  "size_bytes": 1963792,
+  "sha256": "b46c734dce354847890d2c1c98a3c00eccfe92b4908ee1fc218da440f8291426",
+  "message": "GEMINI-only: DUCO measured worker timing, inter-job metadata, retry countdown, independent market and wallet screens, currency refresh. Experimental personal qualification, DUCO-team verification pending."
 }
