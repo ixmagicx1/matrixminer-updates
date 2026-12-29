@@ -1,0 +1,11 @@
+{
+  "family": "SATURN",
+  "release_label": "SATURN-2",
+  "hardware": "ESP32-2432S028",
+  "version": "1.0.7",
+  "firmware_url": "https://raw.githubusercontent.com/ixmagicx1/matrixminer-updates/90c7360ec7b6a0d1c72c94701bfa29c1c84b6de4/saturn/SATURN-2-1.0.7-firmware.bin",
+  "fallback_url": "https://ixmagicx1.github.io/matrixminer-updates/saturn/SATURN-2-1.0.7-firmware.bin",
+  "size_bytes": 1641600,
+  "sha256": "c9f673eaf0bba2c2299366482a48fd7b7c927fefc9b41a7f98ff0ecd5ffb7fa9",
+  "message": "SATURN only: achievements and fun facts .local only; clear mobile wallet editor and fresh 60s PIN-authorized save window. Mining engines unchanged."
+}
