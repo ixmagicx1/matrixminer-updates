@@ -1,11 +1,11 @@
 {
   "family": "SATURN",
-  "release_label": "SATURN-3",
+  "release_label": "SATURN-4",
   "hardware": "ESP32-2432S028",
-  "version": "1.0.8",
-  "firmware_url": "https://raw.githubusercontent.com/ixmagicx1/matrixminer-updates/0518c32916854f188735259483eabc374f7e4a7e/saturn/SATURN-3-1.0.8-firmware.bin",
-  "fallback_url": "https://ixmagicx1.github.io/matrixminer-updates/saturn/SATURN-3-1.0.8-firmware.bin",
-  "size_bytes": 1641168,
-  "sha256": "25f72d5c1eae03425480b336c64e9fa404dd2e203e727de79e5ebfe2f3b1f66d",
-  "message": "SATURN only: Bitcoin-only Horizon, Smart Wi-Fi Setup and four customizable animated backgrounds. Hardware qualification pending."
+  "version": "1.0.9",
+  "firmware_url": "https://raw.githubusercontent.com/ixmagicx1/matrixminer-updates/60eb9cbd1f69e00e7916e3d5897c50ce734c5037/saturn/SATURN-4-1.0.9-firmware.bin",
+  "fallback_url": "https://ixmagicx1.github.io/matrixminer-updates/saturn/SATURN-4-1.0.9-firmware.bin",
+  "size_bytes": 1643968,
+  "sha256": "5d89bd99c5de9de7e7ecf4b2414247f712fa891ee9f5dd19ea27179f44734ea3",
+  "message": "Horizon only: RGB Mode with slow, medium and fast transitions. No changes to mining engine. Hardware qualification pending."
 }
